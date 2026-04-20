@@ -24,5 +24,3 @@ Click on one of these to take you to the section about it\! They are designed to
 [10\. Plugins](?tab=t.0#heading=h.rxmxx9evltp)  
 [11\. Common Errors & Other Misc. Tips](?tab=t.0#heading=h.ymgqck7cib0v)  
 [12\. Thank You For Reading\!](?tab=t.0#heading=h.y4naka5n9es6)  
-*Note 1: This is written as a tutorial for beginners. This is not meant for learning advanced RPG Maker MV stuff. TomatoRadio plans to make her own wiki to document as many possible things in relation to modding OMORI.*  
-*Note 2: This is also written around what we (FruitDragon and TomatoRadio) know about RPG Maker MV and OMORI. If you are a seasoned modder who knows other ways to do things, that’s why, but if you think you have some insight that would be good for this guide, feel free to DM either of us and we’ll see if it would be good to include here.*
