@@ -1,6 +1,6 @@
 # Welcome\!
 
-## *If you’re here to give feedback, please leave your name because we’d like to give Special Thanks to anyone providing feedback that we end up including.*
+*If you’re here to give feedback, please leave your name because we’d like to give Special Thanks to anyone providing feedback that we end up including.*
 
 Currently, I've been working on modding OMORI. But I've noticed something— and that's that there's a lack of tutorials teaching one about RPG Maker MV through the lens of OMORI modding.
 
@@ -8,7 +8,7 @@ So together we, [FruitDragon](https://mods.one/author/fruitdragon) & [TomatoRadi
 
 Click on one of these to take you to the section about it\! They are designed to be read from top to bottom, with repeating concepts directing you back to what you learned above.
 
-## *If you are on Desktop you can also use the Document Tabs feature on the left side of the document. You may have to double-click on “The Actual Guide” to expand it to show all chapters and their subdivisions.*
+*If you are on Desktop you can also use the Document Tabs feature on the left side of the document. You may have to double-click on “The Actual Guide” to expand it to show all chapters and their subdivisions.*
 
 [0\. Setup](?tab=t.0#heading=h.rjhfwp4up45e)  
 [0.1 GitHub \[WIP\]](?tab=t.0#heading=h.qjubav589atl)  
