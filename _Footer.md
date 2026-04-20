@@ -1,0 +1,2 @@
+Note 1: This is written as a tutorial for beginners. This is not meant for learning advanced RPG Maker MV stuff. TomatoRadio plans to make her own wiki to document as many possible things in relation to modding OMORI.
+Note 2: This is also written around what we (FruitDragon and TomatoRadio) know about RPG Maker MV and OMORI. If you are a seasoned modder who knows other ways to do things, that’s why, but if you think you have some insight that would be good for this guide, feel free to DM either of us and we’ll see if it would be good to include here.
