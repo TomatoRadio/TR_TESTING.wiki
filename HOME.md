@@ -1,6 +1,6 @@
 # Welcome\!
 
-*If you’re here to give feedback, please leave your name because we’d like to give Special Thanks to anyone providing feedback that we end up including.*
+-# *If you’re here to give feedback, please leave your name because we’d like to give Special Thanks to anyone providing feedback that we end up including.*
 
 Currently, I've been working on modding OMORI. But I've noticed something— and that's that there's a lack of tutorials teaching one about RPG Maker MV through the lens of OMORI modding.
 
